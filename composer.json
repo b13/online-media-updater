@@ -1,6 +1,12 @@
 {
     "name": "b13/online-media-updater",
     "description": "Update YouTube/Vimeo preview images",
+    "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=online-media-updater",
+    "support": {
+        "docs": "https://github.com/b13/online-media-updater#readme",
+        "source": "https://github.com/b13/online-media-updater",
+        "issues": "https://github.com/b13/online-media-updater/issues"
+    },
     "type": "typo3-cms-extension",
     "license": [
         "GPL-2.0-or-later"
